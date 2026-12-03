@@ -1,6 +1,6 @@
 {
   "name": "url-shortner-data-model",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "scripts": {
     "db:migrate": "sequelize-cli db:migrate",
@@ -17,6 +17,8 @@
     "sequelize": "^6.37.0"
   },
   "devDependencies": {
+    "grunt": "^1.6.3",
+    "grunt-bump": "^0.8.0",
     "sequelize-cli": "^6.6.2"
   }
 }
